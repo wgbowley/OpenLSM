@@ -25,7 +25,7 @@ The board also includes a `3-axis SPI accelerometer` and processes data from the
 
 #### [01_magnetic_encoder](./01_magnetic_encoder) - Linear Encoder Breakout
 
-> *Requires. Validation*
+> *(Boots Correctly) Requires. Validation*
 
 A breakout and mechanical interface for the `AS5311` linear encoder, providing a resolution of `1.95 µm` and an estimated accuracy of `10–20 µm`, 
 depending on mechanical implementation factors. The encoder operates from `0–600 mm/s` and is an incremental `A`, `B`, `Index` type.
@@ -47,7 +47,7 @@ depending on mechanical implementation factors. The encoder operates from `0–6
 
 #### [02_teensy_SFOC](./02_teensy_SFOC) - Teensy 4.1 & SimpleFOC Breakout Board
 
-> *Requires. Validation*
+> *(Boots Correctly) Requires. Validation*
 
 The Teensy SFOC board is a breakout board for the Teensy 4.1 and SimpleFOC Arduino shield with `step/dir` input.
 
