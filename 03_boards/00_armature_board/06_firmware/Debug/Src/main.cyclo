@@ -1,0 +1,4 @@
+../Inc/core_cm4.h:1679:22:void __NVIC_EnableIRQ(IRQn_Type)	2
+../Inc/core_cm4.h:1809:22:void __NVIC_SetPriority(IRQn_Type, uint32_t)	2
+../Src/main.cpp:15:17:void EXTI2_IRQHandler()	2
+../Src/main.cpp:28:5:int main()	1
