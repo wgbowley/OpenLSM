@@ -1,1 +1,4 @@
-../Src/main.cpp:7:5:int main()	16	static
+../Inc/core_cm4.h:1679:22:void __NVIC_EnableIRQ(IRQn_Type)	16	static,ignoring_inline_asm
+../Inc/core_cm4.h:1809:22:void __NVIC_SetPriority(IRQn_Type, uint32_t)	16	static
+../Src/main.cpp:15:17:void EXTI2_IRQHandler()	4	static
+../Src/main.cpp:28:5:int main()	16	static

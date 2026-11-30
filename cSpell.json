@@ -164,5 +164,16 @@
     "OTYPER",
     "OSPEEDR",
     "BSRR",
+    "EXTI",
+    "syscfgen",
+    "NVIC",
+    "EXTICR",
+    "CCER",
+    "CCMR",
+    "SMCR",
+    "AFRL",
+    "AFSEL",
+    "RTSR1",
+    "FTSR1"
   ]
 }
