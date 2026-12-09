@@ -23,6 +23,7 @@
     "**/*.cfg"
   ],
   "words": [
+    "NEMA17",
     "Datasheet",
     "ADXL",
     "ADXL345",

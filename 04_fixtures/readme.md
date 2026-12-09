@@ -2,8 +2,6 @@
 
 #### [00_potting](./00_potting/) - Motor Potting
 
-*(TBD) - Work in progress*
-
 ---
 
 #### [01_validation_setup](./01_validation_setup/) - Validation / Experimental apparatus
@@ -13,5 +11,9 @@ The validation setup consists of a main board designed to collect position data 
 <div align="center">
   <img src="../05_media/04_fixtures/01_validation_setup/rev_1/stand.png" width="700" alt="Test-stand">
 </div>
+
+---
+
+#### [02_winding](./02_winding/) - Winding
 
 ---
