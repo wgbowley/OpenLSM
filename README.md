@@ -104,7 +104,7 @@ The winding machine used two `NEMA17` motors, one in angular control (spindle) a
     width="700"
   >
   
-  <em>Winding machine base frame</em>
+  <em>Mechanical Base</em>
 </div>
 
 ### Supporting Boards
