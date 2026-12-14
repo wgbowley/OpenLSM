@@ -92,9 +92,9 @@ See [`../01_thermal`](./01_simulation/01_thermal) for more details.
 
 A custom winding machine was developed that wound the 18 slots within the motor. The `ER218` potting material then connected the outer forms and the annulus heat sink to the slots, forming the motor armature.
 
----
+#### Winding Machine
 
-The winding machine used two `NEMA17` motors, one in angular control (spindle) and the other in torque control (spool), to lay the concentric turns, and the perpendicular axis to the z-r plane was then controlled using another `NEMA17` in position control using a linear encoder. All three motors used a custom PCB with a `DRV8874` and `MA730` on each, feeding back to a Teensy 4.1. The perpendicular axis also uses the projects custom linear encoder for position feedback.
+The machine used two `NEMA17` motors, one in angular control (spindle) and the other in torque control (spool), to lay the concentric turns, and the perpendicular axis to the z-r plane was then controlled using another `NEMA17` in position control using a linear encoder. All three motors used a custom PCB with a `DRV8874` and `MA730` on each, feeding back to a Teensy 4.1. The perpendicular axis also uses the projects custom linear encoder for position feedback.
 
 <div align="center">
   <table>
