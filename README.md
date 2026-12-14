@@ -36,7 +36,6 @@ Ultimately, the project will conclude by establishing a `reference design` that 
 
 ### Beta
 
-
 An `ironless tubular linear` motor featuring a passive radial `6061` anodized heat sink potted around the enameled copper slots. Due to the low electrical frequency of ~`65 Hz` at a linear velocity of `650 mm/s`, eddy currents are a second-order effect compared to removing heat from the slots. The armature has `18 slots` of `0.3 mm` diameter enamelled wire, with `6` slots in series per phase. The stator is a carbon fibre tube with `10 mm × 10 mm N52` poles arranged as `(N-S|S-N)`. The motor is intended to be used with `12–24 V` supplies.
 
 <div align="center">
@@ -95,7 +94,7 @@ A custom winding machine was developed that wound the 18 slots within the motor.
 
 ---
 
-The winding machine used two `NEMA17` motors, one in angular control (spindle) and the other in torque control (spool), to lay the concentric turns, and the perpendicular axis to the z-r plane was then controlled using another `NEMA17` in position control using a linear encoder. All three motors used a custom PCB with a `DRV8874` and `MA730` on each, feeding back to a Teensy 4.1.
+The winding machine used two `NEMA17` motors, one in angular control (spindle) and the other in torque control (spool), to lay the concentric turns, and the perpendicular axis to the z-r plane was then controlled using another `NEMA17` in position control using a linear encoder. All three motors used a custom PCB with a `DRV8874` and `MA730` on each, feeding back to a Teensy 4.1. The perpendicular axis also uses the projects custom linear encoder for position feedback.
 
 <div align="center">
   <img 

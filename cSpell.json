@@ -175,6 +175,9 @@
     "AFRL",
     "AFSEL",
     "RTSR1",
-    "FTSR1"
+    "FTSR1",
+    "LMR51420XDDCR",
+    "DRV8874PWPR",
+    "TSOT",
   ]
 }
