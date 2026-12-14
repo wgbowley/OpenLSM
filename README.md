@@ -118,7 +118,7 @@ all collected via an `STM32`.
 <div align="center">
   <a href="https://a360.co/4sZ6hOq">
     <img 
-    src="./05_media/04_fixtures/01_validation_setup/rev_1/stand.png" 
+    src="./05_media/04_fixtures/02_validation_setup/rev_1/stand.png" 
     alt="CAD"
     width="700"
     >
@@ -133,7 +133,7 @@ The TeensySFOC board is a breakout board for the Teensy 4.1 and SimpleFOC Arduin
 It is a development board that is not intended for long-term usage.
 
 <div align="center">
-  <img src="./05_media/04_fixtures/01_validation_setup/rev_0/pre-motor-assembly.jpg" alt="Test-stand" width="500">
+  <img src="./05_media/04_fixtures/02_validation_setup/rev_0/pre-motor-assembly.jpg" alt="Test-stand" width="500">
   <p><em>Validation stand with populated teensySFOC, encoder and armature board.</em></p>
 </div>
 
