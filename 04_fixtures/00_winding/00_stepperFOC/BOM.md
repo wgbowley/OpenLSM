@@ -16,7 +16,7 @@ The procurement file is for `1x` board.
 | [ ] | C10, C12 | 2 | 100µF | Capacitor_SMD:CP_Elec_6.3x5.8 | Electrolytic |
 | [ ] | D1, D2 | 2 | LED | LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder | |
 | [-] | IN1 | 1 | Conn_01x02 | Connector_JST:JST_EH_B2B-EH-A_1x02_P2.50mm_Vertical |Any standard JST socket set.   |
-| [ ] | L1 | 1 | 10µH | Inductor_SMD:L_Bourns_SRN6045TA | |
+| [ ] | L1 | 1 | 8.2uH | Inductor_SMD:L_Bourns_SRN6045TA | |
 | [ ] | R1 | 1 | 22.1kΩ | Resistor_SMD:R_0603_1608Metric | |
 | [ ] | R2 | 1 | 100kΩ | Resistor_SMD:R_0603_1608Metric | |
 | [ ] | R3, R4 | 2 | 470Ω | Resistor_SMD:R_0603_1608Metric | |

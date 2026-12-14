@@ -7778,7 +7778,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uH"
+		(property "Value" "8.2uH"
 			(at 88.9 44.704 0)
 			(show_name no)
 			(do_not_autoplace no)

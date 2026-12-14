@@ -8,7 +8,8 @@ boards and does not include the JST socket or the female headers for teensy/simp
 | Status | Reference | Qty | Value | Footprint | Notes / Datasheet |
 |--------|-----------|-----|-------|-----------|-------------------|
 | [x]   | C1, C2    | 2   | 1uf   | Capacitor_SMD:C_1206_3216Metric |  |
-| [x]   | C3, C4    | 2   | 100nf | Capacitor_SMD:C_1206_3216Metric |  |
+| [x]   | C3        | 1   | 10uf   | Capacitor_SMD:C_1206_3216Metric |  |
+| [x]   | C4        | 1   | 100nf | Capacitor_SMD:C_1206_3216Metric |  |
 | [x]   | D1, D2    | 2   | 1N4148 | Diode_SMD:D_SOD-123 | |
 | [-]   | ENC1      | 1   | 01x05 | Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical |  |
 | [-]   | INT1      | 1   | 01x04 | Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical |  |

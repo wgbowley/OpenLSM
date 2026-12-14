@@ -63,7 +63,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "teensy_board.kicad_prl",
+    "filename": "01_main.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {

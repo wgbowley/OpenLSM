@@ -318,6 +318,7 @@
 		(property "Reference" "AB1"
 			(at -0.05 3.45 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "d40c5fb3-c420-4c71-8bff-c80e8adf8033")
 			(effects
 				(font
@@ -612,7 +613,7 @@
 		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 6.3x5.8mm")
 		(tags "capacitor electrolytic")
 		(property "Reference" "C12"
-			(at -2.259304 4.21999 0)
+			(at 0.05 -2.05 0)
 			(layer "F.SilkS")
 			(uuid "d7401a79-1092-422e-af74-815f1c920200")
 			(effects
@@ -1060,7 +1061,7 @@
 		(descr "JST EH series connector, B3B-EH-A (http://www.jst-mfg.com/product/pdf/eng/eEH.pdf)")
 		(tags "connector JST EH vertical")
 		(property "Reference" "ABZ1"
-			(at 0.05 -3.05 0)
+			(at -6.35 -0.05 90)
 			(layer "F.SilkS")
 			(uuid "fbeb440b-fb94-440b-8aa6-9fba6550cdd9")
 			(effects
@@ -1504,7 +1505,7 @@
 		(descr "JST EH series connector, B2B-EH-A (http://www.jst-mfg.com/product/pdf/eng/eEH.pdf)")
 		(tags "connector JST EH vertical")
 		(property "Reference" "IN1"
-			(at 0 -2.85 0)
+			(at 5.2 -0.05 90)
 			(layer "F.SilkS")
 			(uuid "296e32d0-9ee7-4ee9-a5ce-2f7d8edcafe1")
 			(effects
@@ -3329,7 +3330,7 @@
 		(descr "JST EH series connector, B3B-EH-A (http://www.jst-mfg.com/product/pdf/eng/eEH.pdf)")
 		(tags "connector JST EH vertical")
 		(property "Reference" "PA1"
-			(at 0.05 -3.35 90)
+			(at 6.25 0.05 180)
 			(layer "F.SilkS")
 			(uuid "3107b28c-3fa2-458c-8b2a-259d17eb3dc6")
 			(effects
@@ -3773,7 +3774,7 @@
 		(descr "JST EH series connector, B3B-EH-A (http://www.jst-mfg.com/product/pdf/eng/eEH.pdf)")
 		(tags "connector JST EH vertical")
 		(property "Reference" "PB1"
-			(at -0.05 -3.25 90)
+			(at -6.25 0.15 180)
 			(layer "F.SilkS")
 			(uuid "0bb7c129-1678-469d-a316-cc041ac7cd54")
 			(effects
@@ -4376,7 +4377,7 @@
 		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 6.3x5.8mm")
 		(tags "capacitor electrolytic")
 		(property "Reference" "C10"
-			(at -2.25 -4.25 0)
+			(at -0.05 2.05 0)
 			(layer "F.SilkS")
 			(uuid "c5f4773c-bc5d-4d8c-98c1-d222d12f8e94")
 			(effects
@@ -5739,7 +5740,7 @@
 			(uuid "662e0829-dd90-4964-b930-5f5b29418268")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/WBowl/Documents/Work/OpenLSM/04_fixtures/02_winding/04_electrical/02_components/DRV8874PWPR/DRV8874PWPR.step"
+		(model "C:/Users/WBowl/Documents/Work/OpenLSM/04_fixtures/00_winding/00_stepperFOC/03_kicad/02_components/DRV8874PWPR/DRV8874PWPR.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6514,7 +6515,7 @@
 			(uuid "78fd295f-af3c-4541-927a-46de68f07c21")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/WBowl/Documents/Work/OpenLSM/04_fixtures/02_winding/04_electrical/02_components/DRV8874PWPR/DRV8874PWPR.step"
+		(model "C:/Users/WBowl/Documents/Work/OpenLSM/04_fixtures/00_winding/00_stepperFOC/03_kicad/02_components/DRV8874PWPR/DRV8874PWPR.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23874,6 +23875,186 @@
 				(bold yes)
 			)
 			(justify bottom)
+		)
+	)
+	(gr_text "IN1\n"
+		(at 1.6 19.8 0)
+		(layer "F.SilkS")
+		(uuid "8b5089dd-edbe-4bcd-a58d-1d10157ee844")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "IN2\n"
+		(at 1.6 22.2 0)
+		(layer "F.SilkS")
+		(uuid "03100f07-f9d8-4fd0-af90-55f5e638e6f4")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "IS"
+		(at 2.2 17.4 0)
+		(layer "F.SilkS")
+		(uuid "4d54f941-1c0f-4267-8ac3-ed1674731ae2")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "A\n"
+		(at 13.2 3.2 0)
+		(layer "F.SilkS")
+		(uuid "ba1190b3-1763-4f23-a183-56434e7ca401")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "B"
+		(at 15.6 3.2 0)
+		(layer "F.SilkS")
+		(uuid "1eaefff4-8b84-46e9-93c6-633b8a6f1690")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "B-"
+		(at 16.6 33.8 0)
+		(layer "F.SilkS")
+		(uuid "7344899f-204b-4371-b0d9-29ada7bd28fa")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Z"
+		(at 18.2 3.2 0)
+		(layer "F.SilkS")
+		(uuid "1ce68b94-c704-442f-9bb3-b8e54ca8fe63")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "B+"
+		(at 19.2 33.8 0)
+		(layer "F.SilkS")
+		(uuid "e516621a-865f-428d-a93a-d9fdd9c2a79f")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "A+"
+		(at 21.8 33.8 0)
+		(layer "F.SilkS")
+		(uuid "434fb3ec-70c4-46f4-ba9f-82018fa34d51")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "A-"
+		(at 24.4 33.8 0)
+		(layer "F.SilkS")
+		(uuid "8a58d040-0797-45dc-8fe2-080d4322dd91")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "V+"
+		(at 25 3.2 0)
+		(layer "F.SilkS")
+		(uuid "1bc58683-50c3-4b72-97cd-e4dcc6caa0bd")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "GND"
+		(at 27 3.2 0)
+		(layer "F.SilkS")
+		(uuid "08020735-46b9-4a1f-b1ec-7d83fb7f69bc")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "IN1\n"
+		(at 38.8 17 0)
+		(layer "F.SilkS")
+		(uuid "743ddab7-af77-4418-b147-4daefa0c6e40")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "IN2\n"
+		(at 38.8 19.4 0)
+		(layer "F.SilkS")
+		(uuid "e3e0139a-d8c6-4a0b-9844-c435d6447309")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "IS"
+		(at 38.8 22 0)
+		(layer "F.SilkS")
+		(uuid "317cdec0-0c30-42f3-a83c-a8f1b4f6c9b9")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left bottom)
 		)
 	)
 	(gr_text "StepperFOC Board\nREV 0 - Wgbowley - 14-12-26"
