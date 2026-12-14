@@ -96,14 +96,18 @@ A custom winding machine was developed that wound the 18 slots within the motor.
 
 The winding machine used two `NEMA17` motors, one in angular control (spindle) and the other in torque control (spool), to lay the concentric turns, and the perpendicular axis to the z-r plane was then controlled using another `NEMA17` in position control using a linear encoder. All three motors used a custom PCB with a `DRV8874` and `MA730` on each, feeding back to a Teensy 4.1. The perpendicular axis also uses the projects custom linear encoder for position feedback.
 
-<div align="center">
-  <img 
-    src="./05_media/04_fixtures/02_winding/stand.png" 
-    alt="CAD"
-    width="700"
-  >
-  
-  <em>Mechanical Base</em>
+<div align="center" style="display: flex; justify-content: center; gap: 20px;">
+  <div>
+    <img src="./05_media/04_fixtures/00_winding/stand.png" alt="CAD" width="350">
+    <br>
+    <em>Mechanical Base</em>
+  </div>
+
+  <div>
+    <img src="./05_media/04_fixtures/00_winding/StepperFOC_board_top.png" alt="Other" width="350">
+    <br>
+    <em>StepperFOC Board</em>
+  </div>
 </div>
 
 ### Supporting Boards
