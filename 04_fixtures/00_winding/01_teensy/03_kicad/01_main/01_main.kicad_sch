@@ -138,7 +138,7 @@
 					)
 				)
 				(pin output line
-					(at 22.86 2.54 180)
+					(at 22.86 6.35 180)
 					(length 3.81)
 					(name "SW"
 						(effects
@@ -174,7 +174,7 @@
 					)
 				)
 				(pin input line
-					(at 22.86 6.35 180)
+					(at 22.86 2.54 180)
 					(length 3.81)
 					(name "FB"
 						(effects
@@ -3163,6 +3163,18 @@
 		)
 		(uuid "d6d9b4c6-2642-4751-9793-946e7c08e1b1")
 	)
+	(text "Must saturate above 3.0 A to ensure \nthe current is within the linear region."
+		(exclude_from_sim no)
+		(at 55.88 21.844 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "d9a1f03a-6789-4355-99b5-9c5fc787f42c")
+	)
 	(text "Step-down Converter\n"
 		(exclude_from_sim no)
 		(at 49.53 17.526 0)
@@ -3733,6 +3745,17 @@
 		)
 		(uuid "691c2676-d368-49e0-a15f-a7f0dda2bc93")
 	)
+	(polyline
+		(pts
+			(xy 55.88 24.13) (xy 93.98 24.13)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "6956c71e-6cca-4269-aa93-1ee4a76eab9b")
+	)
 	(wire
 		(pts
 			(xy 21.59 121.92) (xy 25.4 121.92)
@@ -3742,6 +3765,17 @@
 			(type default)
 		)
 		(uuid "6b7f0e6c-f874-4f93-8beb-9760bb5e730b")
+	)
+	(polyline
+		(pts
+			(xy 93.98 43.18) (xy 93.98 24.13)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "6d9e8897-a99c-4ab2-aa6f-eaff5b84a9c6")
 	)
 	(wire
 		(pts
