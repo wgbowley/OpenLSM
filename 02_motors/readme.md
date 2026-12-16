@@ -1,5 +1,4 @@
 ### 02_motors
----
 
 #### [01_prototype_beta](./01_prototype_beta) - Ironless Tubular Linear Motor
 
@@ -8,7 +7,7 @@ An `ironless tubular linear` motor featuring a passive radial `6061` annular hea
 <div align="center">
   <a href="https://a360.co/4z4PTOW">
     <img 
-      src="../05_media/03_prototype_beta/rev_3/motor_design_in_cad_cross_section.png" 
+      src="../05_media/03_prototype_beta/rev_3/01_cad/motor_design_in_cad_cross_section.png" 
       alt="Cross Section CAD"
       width="700"
      >
