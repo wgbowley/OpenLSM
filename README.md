@@ -100,12 +100,12 @@ The machine used two `NEMA17` motors, one in angular control (spindle) and the o
   <table>
     <tr>
       <td align="center">
-        <img src="./05_media/04_fixtures/00_winding/stand.png" alt="CAD" width="350">
+        <img src="./05_media/04_fixtures/00_winding/00_cad/stand.png" alt="CAD" width="350">
         <br>
         <em>Mechanical Base</em>
       </td>
       <td align="center">
-        <img src="./05_media/04_fixtures/00_winding/StepperFOC_board_top.png" alt="StepperFOC Board" width="350">
+        <img src="./05_media/04_fixtures/00_winding/00_cad/StepperFOC_board_top.png" alt="StepperFOC Board" width="350">
         <br>
         <em>StepperFOC Board</em>
       </td>
