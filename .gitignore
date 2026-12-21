@@ -31,3 +31,8 @@
 .cproject
 .project
 .metadata
+
+# Ignore Firmware Build folders
+Debug/
+Release/
+build/
