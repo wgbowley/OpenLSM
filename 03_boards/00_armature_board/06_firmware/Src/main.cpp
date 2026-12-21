@@ -12,16 +12,18 @@ int main() {
     (void)RCC->AHB2ENR;
     (void)RCC->APB2ENR;
 
-    // (LED) PA12 = push-pull output
+    // PA12 = push-pull output (LED)
     GPIOA->MODER = (GPIOA->MODER & ~GPIO_MODER_MODE12_Msk) | (1U << GPIO_MODER_MODE12_Pos);
     GPIOA->OTYPER  &= ~GPIO_OTYPER_OT12;
     GPIOA->OSPEEDR &= ~GPIO_OSPEEDR_OSPEED12_Msk;
 
-    // PB6 = USART1_TX, AF7
-    GPIOB->MODER = (GPIOB->MODER & ~GPIO_MODER_MODE6_Msk) | (2U << GPIO_MODER_MODE6_Pos);
-    GPIOB->AFR[0] = (GPIOB->AFR[0] & ~GPIO_AFRL_AFSEL6_Msk) | (7U << GPIO_AFRL_AFSEL6_Pos);
+    // PB6 = USART1_TX, AF7. PB7 left alone (no RX).
+    GPIOB->MODER = (GPIOB->MODER & ~GPIO_MODER_MODE6_Msk)
+                 | (2U << GPIO_MODER_MODE6_Pos);
+    GPIOB->AFR[0] = (GPIOB->AFR[0] & ~GPIO_AFRL_AFSEL6_Msk)
+                  | (7U << GPIO_AFRL_AFSEL6_Pos);
 
-    // USART1: 115200 8N1, TX only, 16 MHz PCLK2
+    // USART1: 115200 8N1, TX only (no RE), 16 MHz PCLK2
     USART1->BRR = 16000000U / 115200U;
     USART1->CR1 = USART_CR1_TE | USART_CR1_UE;
 
