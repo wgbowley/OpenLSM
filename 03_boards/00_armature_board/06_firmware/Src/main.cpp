@@ -2,7 +2,7 @@
 
 #define STM32G431xx
 #include <cstdint>
-#include "stm32g4xx.h"
+#include "generic/stm32g4xx.h"
 
 
 namespace {
