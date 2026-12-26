@@ -27,6 +27,7 @@
   "words": [
     "ADXL",
     "ADXL345",
+    "axvline",
     "AFRL",
     "AFSEL",
     "ATST",
@@ -175,6 +176,6 @@
     "ylabel",
     "ylim",
     "yticklabels",
-    "zorder"
+    "zorder",
   ]
 }

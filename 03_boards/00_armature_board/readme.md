@@ -2,8 +2,9 @@
 
 OpenLSM uses `closed-loop control` to position the motor's armature. 
 This requires a device to measure the armature's position: [`an encoder board`](../02_magnetic_encoder). 
-OpenLSM also requires acceleration and thermal data for validating the motor's transient behaviour during operation. To achieve this, 
-an `SPI` accelerometer is used to collect `3-axis` acceleration data, and an array of `8` thermistors across the motor's `z-axis` is used to collect temperature data `T(z, t)`.
+OpenLSM also requires acceleration and thermal data for validating the motor's transient behavior during operation. 
+To achieve this, an `SPI` accelerometer is used to collect `3-axis` acceleration data, and an array of `8` thermistors across the motor's `z-axis` 
+is used to collect temperature data `T(z, t)`.
 
 The array consists of `8` NTC thermistors and an analog multiplexer, which feeds into the ADC pin on the peripheral controller. 
 The data collected from these sensors is then processed into relevant quantities and sent over the `RS-485/RS-422` link to the motor controller board.
@@ -64,6 +65,8 @@ Each M2 bolt hole is directly connected to the GND plane with exposed copper aro
 *(TBD) - Work in progress*
 
 > Programming is done via a `2×3 pin`, `2.54 mm` vertical male connector on the board, located near the `STM32G431K6Tx `.
+
+> Issue with the contractors on the `SW_Push_1P1T_NO_CK_KMR2` button for boot.
 
 ---
 
