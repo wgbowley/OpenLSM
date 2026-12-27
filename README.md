@@ -184,7 +184,8 @@ This folder contains items that were attempted but dropped, as they were determi
 
 ```
 00 - 96 V, 30 A triple half-bridge driver.
-01 - Hybrid model between FEMM and Biot–Savart
+01 - Python library for interpreting FEMM
+02 - Hybrid model between FEMM and Biot–Savart
 ```
 
 See [`06_dropped`](./06_dropped/) for more details.

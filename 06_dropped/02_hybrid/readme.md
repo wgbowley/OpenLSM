@@ -29,6 +29,6 @@ This hybrid model uses the inverse Clarke and Park transforms to compute the pha
 ### Documentation
 
 Reference: [`Build a reduced order model for tubular linear synchronous motors`](https://github.com/wgbowley/OpenLSM/issues/7)<br>
-Reduced Order Modelling tool: [`ifemm`](https://github.com/wgbowley/iFEMM)
+<!-- Reduced Order Modelling tool: [`ifemm`](https://github.com/wgbowley/iFEMM) -->
 
 ---
