@@ -8,7 +8,7 @@ Thanks for downloading the OpenLSM repository `▽`ʃ♡
 -->
 
 <div align="center">
-  <img src="05_media/01_logos/black_background.png" alt="OpenLSM" width="700">
+  <img src="05_media/01_logos/github_dark_mode_background.png" alt="OpenLSM" width="700">
   
   Low-Cost Linear Synchronous Permanent-Magnet Motor <br>
 </div>
