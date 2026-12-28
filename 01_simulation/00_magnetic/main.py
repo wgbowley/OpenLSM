@@ -21,7 +21,7 @@ ROOT_DIR = Path(__file__).resolve().parents[0]
 parameters_path = ROOT_DIR / "parameters.uiv"
 parameters = Parser.open(parameters_path, ROOT_DIR / "../derived.ut")
 
-# Magnetic Solver for tubular linear motor
+# Magnetic solver for tubular linear motor
 solver = Solver(parameters)
 
 # Calculates the sampling domain & step sizes
