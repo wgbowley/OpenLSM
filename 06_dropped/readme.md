@@ -29,11 +29,7 @@ A Python library for interpreting Finite Element Method Magnetic (FEMM) files an
 through a Python attribute-based interface. `ifemm` exposes the `A-field` as `A(x,y)` and `B-field` as `B(x,y)`, independent of planar or axisymmetric coordinate systems.
 
 <div align="center">
-  <img 
-    src="./01_ifemm/media/planar_llc_b_field.png" 
-    alt="B-field of transformer" 
-    style="max-width: 400px;"
-  >
+  <img src="./01_ifemm/media/planar_llc_b_field.png" alt="B-field of transformer" width="700">
   <p>
   <em> B-field of a planar LLC transformer from FEMM (.ans) </em>
   </p>
