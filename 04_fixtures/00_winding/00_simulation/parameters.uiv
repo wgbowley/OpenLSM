@@ -2,25 +2,36 @@
 format: 0.1.2
 unit_frame: derived.ut
 
-# ---------------------------------------------
+# --------------------------------------------------
 
 [notes]
 simulation: "Reduced Order Analytical Model"
 system:     "Axisymmetric (Z-R) (Axial-Radial)"
 
-# ---------------------------------------------
+# --------------------------------------------------
 
 [numerics]
-time_step:     1 m(s)          # Approx. real-t control
-line_frequency: 10 (s^-1)       # L_v = (Var) * 2*pi*R
+time_step:     1 m(s)
 
-# ---------------------------------------------
+# --------------------------------------------------
+
+[system]
+# Distance from spindle to spool axises
+axis_length: 100 m(m)
+
+# Initial radius of the spindle form
+spindle_radius: 13 m(m)
+spindle_speed: 10 (s^-1)
+
+# Initial radius of the wire spool
+spool_radius: 34 m(m)
+
+# --------------------------------------------------
 
 [slot]
 axial_pitch:    3.333 m(m)
 axial_length:   3.30 m(m)
 
-former_radius:      13 m(m)
 radial_thickness:   4.8 m(m)
 
 [slot.material]
@@ -29,4 +40,5 @@ fill_factor:    0.8 (∅)
 
 tensile_modulus:  110 G(Pa)
 
-# ---------------------------------------------
+# --------------------------------------------------
+
