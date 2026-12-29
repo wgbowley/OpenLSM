@@ -11,7 +11,8 @@ system:     "Axisymmetric (Z-R) (Axial-Radial)"
 # --------------------------------------------------
 
 [numerics]
-time_step:     1 m(s)
+time_step:          1 m(s)
+sector_step:      16 (∅)
 
 # --------------------------------------------------
 

@@ -191,7 +191,7 @@ class Solver:
         self.armature_offset = self.dipole_axial_length / 2
 
     def _compute_turns(self) -> f:
-        """ Computes the number of turns while according for the insulation & stacking. """
+        """ Computes the number of turns while accounting for the insulation & stacking. """
         slot_section = self.slot_axial_length * self.slot_radial_thickness
         wire_section = pi * (self.wire_diameter / 2) ** 2
 
