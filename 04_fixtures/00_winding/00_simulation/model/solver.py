@@ -1,6 +1,6 @@
 """ Filename: Solver.py """
 
-from math import floor, pi, cos, sin
+from math import floor, pi
 from builtins import float as f
 
 from picounits import Q, DynamicLoader, strip_quantity as validate
