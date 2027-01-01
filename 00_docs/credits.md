@@ -1,7 +1,7 @@
 ### Credits
 
 #### Research & Development Enabled by:
-- [Lawson Gallup](https://github.com/LawsonDG) - Thank you for the initial idea behind making a linear motor for 3D printers and your continued support.
+- [Lawson Gallup](https://github.com/LawsonDG) - Thank you for the initial idea behind making a linear motor for 3D printers and your support.
 - [SimpleFOC](https://simplefoc.com/) - Thank you to the SimpleFOC team for developing such a wonderful driver, specifically Runger, for the encoder help.
 
 #### Prior Research & Inspiration
