@@ -27,6 +27,7 @@ class Solver:
         self.layers = floor(self.radial_thickness / self.wire_diameter)
         self.turns_per_layer = floor(self.turns / self.layers)
 
+
     def _compute_turns(self) -> f:
         """ Computes the number of turns while accounting for the insulation & stacking. """
         slot_section = self.axial_pitch * self.radial_thickness
@@ -39,12 +40,11 @@ class Solver:
         """ Extracts qualities from attribute tree and validates units """
         # Numerical
         self.step_size = validate(parameters.numerics.time_step, TIME)
-        self.sector_step = validate(parameters.numerics.sector_step, NULLSET)
+        self.feed_rate = validate(parameters.numerics.feed_rate, LENGTH / TIME)
 
         # System
         self.axis_length = validate(parameters.system.axis_length, LENGTH)
         self.spindle_radius = validate(parameters.system.spindle_radius, LENGTH)
-        self.spindle_speed = validate(parameters.system.spindle_speed, LENGTH)
         self.spool_radius = validate(parameters.system.spool_radius, LENGTH)
 
         # Slot

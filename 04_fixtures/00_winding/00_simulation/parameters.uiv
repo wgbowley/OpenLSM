@@ -11,8 +11,8 @@ system:     "Axisymmetric (Z-R) (Axial-Radial)"
 # --------------------------------------------------
 
 [numerics]
-time_step:          1 m(s)
-sector_step:      16 (∅)
+time_step:  1 m(s)
+feed_rate:  10 m(m/s)
 
 # --------------------------------------------------
 
@@ -20,12 +20,9 @@ sector_step:      16 (∅)
 # Distance from spindle to spool axises
 axis_length: 100 m(m)
 
-# Initial radius of the spindle form
-spindle_radius: 13 m(m)
-spindle_speed: 10 (s^-1)
-
-# Initial radius of the wire spool
+# Initial radius of the spool & spindle
 spool_radius: 34 m(m)
+spindle_radius: 13 m(m)
 
 # --------------------------------------------------
 
